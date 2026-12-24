@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var h='es',s=null;try{s=localStorage.getItem('stardeck-idioma')}catch(e){}
+if(/bot|crawl|spider/i.test(navigator.userAgent))return;
+var w=s||(/^es/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'')?'es':'en');
+if(w!==h)location.replace('../manual.html'+location.hash)})()</script>
+<title>Manual de Stardeck</title><meta name="description" content="Cómo se toca Stardeck desde la Maschine MK3: recetas paso a paso, instrumentos, efectos, tus propios cartuchos y todos los botones.">
+<meta property="og:title" content="Manual de Stardeck"><meta property="og:description" content="Cómo se toca Stardeck desde la Maschine MK3: recetas paso a paso, instrumentos, efectos, tus propios cartuchos y todos los botones."><meta property="og:image" content="https://jsrxar77.github.io/stardeck-web/img/portada.png"><meta property="og:url" content="https://jsrxar77.github.io/stardeck-web/es/manual.html"><meta property="og:locale" content="es_AR"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://jsrxar77.github.io/stardeck-web/es/manual.html"><link rel="alternate" hreflang="en" href="https://jsrxar77.github.io/stardeck-web/manual.html"><link rel="alternate" hreflang="es" href="https://jsrxar77.github.io/stardeck-web/es/manual.html"><link rel="alternate" hreflang="x-default" href="https://jsrxar77.github.io/stardeck-web/manual.html">
+<link rel="icon" href="../marca.svg" type="image/svg+xml"><link rel="stylesheet" href="../estilo.css"></head><body>
+<a class="salto" href="#contenido">Ir al contenido</a>
+<header class="barra"><a class="casa" href="index.html"><img src="../marca.svg" alt="" width="32" height="32"><span>Stardeck</span></a>
+<nav aria-label="Principal"><a href="index.html#instrumentos">Instrumentos</a><a href="index.html#cartuchos">Cartuchos</a><a href="index.html#efectos">Efectos</a><a href="index.html#android">Android</a><a href="manual.html" aria-current=page>Manual</a><a class="idioma" href="../manual.html" hreflang="en" lang="en" onclick="try{localStorage.setItem('stardeck-idioma','en')}catch(e){};this.href='../manual.html'+location.hash">English</a></nav></header>
+<main id="contenido"><h1>Manual</h1>
+<p class="bajada">Cómo se toca Stardeck desde la Maschine MK3, desde el primer minuto. Los pasos de estas recetas salen de los recorridos que se prueban en una MK3 real.</p>
+<nav class="indice" aria-label="Índice"><a href="#abrir">Qué hace falta y cómo se abre</a> <a href="#unidad">La MK3 en un minuto</a> <a href="#recetas">Recetas</a> <a href="#instrumentos">Los instrumentos</a> <a href="#tus-samples">Samples: tus propios sonidos</a> <a href="#cartuchos">Cartuchos: hacé tu instrumento</a> <a href="#efectos">Los efectos</a> <a href="#botones">Todos los botones</a> <a href="#problemas">Si algo no anda</a> <a href="#limites">Lo que no hace</a></nav>
+
+<h2 id="abrir">Qué hace falta y cómo se abre</h2>
+<p class="nota">Stardeck es un proyecto personal en desarrollo. Todavía no hay una versión para descargar.</p>
+<ul>
+<li><b>Una Maschine MK3</b>, enchufada por USB.</li>
+<li><b>Una Mac</b>, o una consola o teléfono <b>Android 13</b> o más nuevo, de 64 bits.</li>
+<li><b>Opcional:</b> tus librerías de Maschine. Sin ellas suenan los sintetizadores; los kits y samples necesitan sus archivos.</li>
+</ul>
+<h3>En la Mac</h3>
+<p>Cerrá Maschine y Octachrome, porque también toman la MK3. Enchufá la MK3 y abrí Stardeck.</p>
+<h3>En Android</h3>
+<ol>
+<li>Cerrá Octachrome, si la tenés abierta.</li>
+<li>Abrí Stardeck y aceptá el permiso de grabar audio. No graba nada: sin él, Android pregunta cada vez que enchufás la MK3.</li>
+<li>Enchufá la MK3. Cuando Android pregunte, elegí Stardeck y «siempre».</li>
+<li>Ya podés apagar la pantalla. Todo sigue en la MK3.</li>
+</ol>
+
+<h2 id="unidad">La MK3 en un minuto</h2>
+<ul>
+<li><b>Botones de arriba, 1 a 8:</b> hacen lo que dice la pantalla justo debajo de cada uno.</li>
+<li><b>Perillas 1 a 8:</b> cambian el valor que está escrito encima de cada una.</li>
+<li><b>Rueda 4D:</b> se gira para elegir, se aprieta para entrar y se empuja a los costados para moverse.</li>
+<li><b>Pads:</b> cada uno es un sonido. Dieciséis sonidos forman un grupo, y hay grupos de la A a la H.</li>
+<li><b>SHIFT:</b> cambia lo que hacen los otros botones mientras se mantiene apretado.</li>
+</ul>
+<p class="nota">En este manual, «mantené» significa dejar apretado el botón mientras se hace lo demás. Para deshacer cualquier cosa: <kbd>SHIFT</kbd> + pad 1.</p>
+
+<h2 id="recetas">Recetas</h2>
+
+<div class="receta" id="demo"><h3>Abrir la canción de ejemplo</h3>
+<ol><li><kbd>FILE</kbd> y botón 6 (PROJECTS).</li><li><b>(Demo) Stardeck House</b> es la primera de la lista. Botón 8 (LOAD).</li><li>Si pregunta «Save changes», el botón 6 (DON'T SAVE) descarta lo anterior y el 5 (SAVE) lo guarda.</li><li><kbd>PLAY</kbd>.</li></ol>
+<p>Con los grupos A a G y los pads vas viendo cada instrumento mientras suena. La batería, el piano y las voces necesitan la Factory de Maschine 2.</p>
+<figure><img class="mk3" src="../img/demo.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La canción de ejemplo, primera en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar."><figcaption>La canción de ejemplo, primera en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar.</figcaption></figure>
+</div>
+
+<div class="receta" id="instrumento"><h3>Poner un instrumento en un pad</h3>
+<ol><li>Tocá el pad.</li><li><kbd>PLUG-IN</kbd> y <b>apretá la rueda</b>.</li><li>Girala hasta el que quieras. La perilla 3 (VENDOR) separa los de DECKARD de los de Octachrome.</li><li>Botón 8 (LOAD), y ya suena en el pad.</li></ol>
+<figure><img class="mk3" src="../img/plugins.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Los instrumentos, cada uno con su imagen."><figcaption>Los instrumentos, cada uno con su imagen.</figcaption></figure>
+</div>
+
+<div class="receta" id="presets"><h3>Buscar un sonido hecho</h3>
+<ol><li><kbd>BROWSE</kbd>.</li><li>Botones 1 y 2: cambian de tipo (proyectos, grupos, sonidos, instrumentos, efectos, loops y one-shots).</li><li>Perilla 1: la marca. Perilla 2: el producto.</li><li>Perilla 8: el sonido. Botón 8 (LOAD) lo carga en el pad.</li></ol>
+<p>El botón 4 (USER) muestra solo lo tuyo.</p>
+<figure><img class="mk3" src="../img/browse.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Los presets de Wind, en BROWSE."><figcaption>Los presets de Wind, en BROWSE.</figcaption></figure>
+</div>
+
+<div class="receta" id="ritmo"><h3>Armar un ritmo paso a paso</h3>
+<ol><li>Tocá el pad del sonido, por ejemplo un bombo.</li><li><kbd>STEP</kbd>. Ahora los dieciséis pads son los pasos.</li><li>Pads 1, 5, 9 y 13: un bombo en cada tiempo. Tocar un paso prendido lo saca.</li><li><kbd>PLAY</kbd>.</li><li>El botón 3 (DOUBLE) duplica el largo del patrón.</li></ol>
+<figure><img class="mk3" src="../img/step.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Cuatro bombos en modo STEP."><figcaption>Cuatro bombos en modo STEP.</figcaption></figure>
+</div>
+
+<div class="receta" id="grabar"><h3>Grabar lo que tocás</h3>
+<ol><li><kbd>PAD MODE</kbd>, para que los pads vuelvan a ser sonidos.</li><li><kbd>REC</kbd> y <kbd>PLAY</kbd>.</li><li>Tocá. Con <kbd>STOP</kbd> termina.</li><li>Mantené <kbd>EVENTS</kbd>: el botón 5 (QUANTIZE) acomoda las notas al tiempo y el 6 (CLEAR ALL) las borra.</li></ol>
+<p>Para borrar las notas de un solo sonido, mantené <kbd>ERASE</kbd> y tocá su pad. El metrónomo es <kbd>SHIFT</kbd> + <kbd>TAP</kbd>.</p>
+<figure><img class="mk3" src="../img/eventos.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: EVENTS, con las notas grabadas de dos sonidos."><figcaption>EVENTS, con las notas grabadas de dos sonidos.</figcaption></figure>
+</div>
+
+<div class="receta" id="repeticion"><h3>Repetir un pad</h3>
+<ol><li>Mantené <kbd>NOTE REPEAT</kbd> y mantené un pad.</li><li>Los botones 5 a 8 cambian la velocidad. El 3 (HOLD) la deja sonando sola.</li></ol>
+<figure><img class="mk3" src="../img/repetir.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: NOTE REPEAT, con sus cuatro velocidades."><figcaption>NOTE REPEAT, con sus cuatro velocidades.</figcaption></figure>
+</div>
+
+<div class="receta" id="notas"><h3>Tocar notas y acordes</h3>
+<ol><li>Elegí un sonido con notas, por ejemplo Keys.</li><li><kbd>KEYBOARD</kbd>: los pads son las notas. Los botones 5 y 6 bajan y suben la octava.</li><li><kbd>CHORDS</kbd>: cada pad es un acorde entero.</li><li><kbd>PAD MODE</kbd> vuelve a los sonidos.</li></ol>
+<figure><img class="mk3" src="../img/acordes.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: CHORDS en las pantallas."><figcaption>CHORDS en las pantallas.</figcaption></figure>
+</div>
+
+<div class="receta" id="patrones"><h3>Patrones y escenas</h3>
+<ol><li>Mantené <kbd>PATTERN</kbd>: botón 5 crea uno, 4 duplica, 6 borra. Los pads eligen cuál suena.</li><li>Mantené <kbd>SCENE</kbd>: igual, con las escenas. Una escena guarda qué patrón suena en cada grupo.</li></ol>
+<figure><img class="mk3" src="../img/patrones.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Tres patrones en el mismo grupo."><figcaption>Tres patrones en el mismo grupo.</figcaption></figure>
+<figure><img class="mk3" src="../img/escenas.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Las escenas, cada una con su color."><figcaption>Las escenas, cada una con su color.</figcaption></figure>
+</div>
+
+<div class="receta" id="cancion"><h3>Armar la canción</h3>
+<ol><li><kbd>ARRANGE</kbd>.</li><li>Mantené <kbd>SHIFT</kbd> y elegí el botón 2 (SONG). El 1 vuelve a IDEAS.</li><li>El botón 5 agrega una sección y el 6 la borra.</li><li><kbd>SHIFT</kbd> + <kbd>RESTART</kbd> prende y apaga la repetición.</li></ol>
+<figure><img class="mk3" src="../img/cancion.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La canción, en secciones."><figcaption>La canción, en secciones.</figcaption></figure>
+</div>
+
+<div class="receta" id="mute"><h3>Silenciar y dejar solo</h3>
+<ol><li>Mantené <kbd>MUTE</kbd> y tocá un pad: se calla. Otra vez, y vuelve.</li><li>Mantené <kbd>SOLO</kbd> y tocá un pad: suena solo ese.</li><li>Mantené <kbd>SELECT</kbd> y tocá un pad: lo elige sin que suene.</li></ol>
+<figure><img class="mk3" src="../img/mute.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: MUTE: los pads callados quedan tachados."><figcaption>MUTE: los pads callados quedan tachados.</figcaption></figure>
+</div>
+
+<div class="receta" id="poner-efectos"><h3>Agregar un efecto</h3>
+<ol><li><kbd>PLUG-IN</kbd>. Los botones 1, 2 y 3 eligen dónde: MASTER, GROUP o SOUND.</li><li>En un sonido, empujá la rueda a la derecha hasta el <b>«+»</b>. En un grupo o en el master vacíos ya estás ahí.</li><li>Apretá la rueda, elegí el efecto y botón 8 (LOAD).</li><li>Para sacarlo: <kbd>SHIFT</kbd> + botón 8 (REMOVE).</li></ol>
+<p>También hay presets: <kbd>BROWSE</kbd>, EFFECTS. Cada efecto trae cuatro, menos el afinador. Los siete de Octachrome dibujan en la pantalla lo que le hacen al sonido.</p>
+<figure><img class="mk3" src="../img/efectos.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La lista de efectos."><figcaption>La lista de efectos.</figcaption></figure>
+<figure><img class="mk3" src="../img/dibujo.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Octa Filter: su curva se mueve con las tres perillas."><figcaption>Octa Filter: su curva se mueve con las tres perillas.</figcaption></figure>
+<figure><img class="mk3" src="../img/presets-efectos.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Los presets de efectos, en BROWSE."><figcaption>Los presets de efectos, en BROWSE.</figcaption></figure>
+</div>
+
+<div class="receta" id="tira"><h3>Tocar un Perform FX con la tira</h3>
+<ol><li><kbd>PLUG-IN</kbd>, botón 2 (GROUP) y apretá la rueda. Los ocho Perform están al final de la lista.</li><li>Cargá uno con el botón 8.</li><li><kbd>SHIFT</kbd> + <kbd>PERFORM</kbd> muestra su página. Tocalo con el dedo en la tira.</li></ol>
+<p><kbd>PITCH</kbd>, <kbd>MOD</kbd> y <kbd>NOTES</kbd> le dan otros usos a la tira.</p>
+<figure><img class="mk3" src="../img/perform.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Los Perform FX, en un grupo."><figcaption>Los Perform FX, en un grupo.</figcaption></figure>
+</div>
+
+<div class="receta" id="samples"><h3>Usar y cortar un sample</h3>
+<ol><li><kbd>BROWSE</kbd>, ONE-SHOTS, y botón 8 para cargarlo en el pad.</li><li><kbd>SAMPLE</kbd> abre el editor.</li><li>Los botones 1 a 4 son: grabar, editar, cortar en partes (SLICE) y repartir en zonas.</li></ol>
+<figure><img class="mk3" src="../img/editar.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: El editor de samples."><figcaption>El editor de samples.</figcaption></figure>
+<figure><img class="mk3" src="../img/cortar.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: SLICE: un sample cortado en partes."><figcaption>SLICE: un sample cortado en partes.</figcaption></figure>
+</div>
+
+<div class="receta" id="mezclar"><h3>Mezclar</h3>
+<ol><li><kbd>MIX</kbd>: las perillas son el volumen de ocho sonidos.</li><li><kbd>CHANNEL</kbd>: la salida, el volumen y el paneo de un sonido.</li><li><kbd>VOLUME</kbd> y la rueda: el volumen general.</li></ol>
+<figure><img class="mk3" src="../img/mezcla.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La mezcla de ocho sonidos."><figcaption>La mezcla de ocho sonidos.</figcaption></figure>
+</div>
+
+<div class="receta" id="modular"><h3>Que una perilla se mueva sola</h3>
+<ol><li><kbd>SHIFT</kbd> + <kbd>SELECT</kbd> y tocá un pad: crea un LFO.</li><li>Los botones cambian la forma y las perillas la velocidad y la profundidad.</li><li><kbd>SHIFT</kbd> + <kbd>SOLO</kbd> abre la matriz, donde se elige qué mueve.</li></ol>
+<p>Para grabar un movimiento hecho a mano, prendé <kbd>AUTO</kbd> y girá la perilla con la canción en marcha.</p>
+<figure><img class="mk3" src="../img/lfo.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Un LFO sincronizado al tempo."><figcaption>Un LFO sincronizado al tempo.</figcaption></figure>
+</div>
+
+<div class="receta" id="fotos"><h3>Guardar una foto de todas las perillas</h3>
+<ol><li><kbd>SHIFT</kbd> + <kbd>LOCK</kbd>.</li><li>Tocá un pad vacío: guarda cómo está todo. Tocarlo de nuevo vuelve a ese momento.</li><li>El botón 6 borra la foto y <kbd>LOCK</kbd> sale.</li></ol>
+<figure><img class="mk3" src="../img/lock.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Una foto guardada en el pad 1."><figcaption>Una foto guardada en el pad 1.</figcaption></figure>
+</div>
+
+<div class="receta" id="tempo"><h3>Tempo y swing</h3>
+<ol><li><kbd>TEMPO</kbd> y girá la rueda, o tocá <kbd>TAP</kbd> varias veces al ritmo.</li><li><kbd>SWING</kbd> y la rueda.</li><li>Mantené <kbd>SHIFT</kbd> + <kbd>FOLLOW</kbd> para elegir la grilla.</li></ol>
+</div>
+
+<div class="receta" id="guardar"><h3>Guardar</h3>
+<ol><li><kbd>FILE</kbd>: ahí están guardar, abrir, proyecto nuevo y exportar el audio.</li><li>El botón 3 guarda con un nombre nuevo. La perilla 1 elige qué: el proyecto, el grupo o el sonido.</li><li>Un preset de instrumento: <kbd>PLUG-IN</kbd> y <kbd>SHIFT</kbd> + botón 4 (SAVE). Aparece en <kbd>BROWSE</kbd>, en USER.</li></ol>
+<figure><img class="mk3" src="../img/guardar.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Guardar un sonido con nombre nuevo."><figcaption>Guardar un sonido con nombre nuevo.</figcaption></figure>
+</div>
+
+<h2 id="instrumentos">Los instrumentos</h2>
+<div class="tabla"><table><tr><th>Nombre</th><th>Qué hace</th><th>Presets</th></tr><tr><td><b>Acid</b></td><td>Bajo con filtro resonante, acento y slide.</td><td>Classic, Squelch, Deep, Screamer, Rubber, Short, Sub, Dirty</td></tr><tr><td><b>Keys</b></td><td>Órgano de barras y piano eléctrico.</td><td>Full, Jazz, Flute, Rock, Rhodes, Bell, Dirty, Soft</td></tr><tr><td><b>Voice</b></td><td>Voz por formantes: vocales, coro y susurro.</td><td>Ah, Eh, Ee, Oh, Oo, Choir, Whisper, Giant</td></tr><tr><td><b>FM Bass</b></td><td>Bajo por modulación de frecuencia.</td><td>Sub, Round, Growl, Metal, Pluck, Slide, Acid, Fat</td></tr><tr><td><b>Wind</b></td><td>Flautas y cañas.</td><td>Flute, Alto, Clarinet, Shakuhachi, Ocarina, Reed, Whistle, Air</td></tr><tr><td><b>Bow</b></td><td>Cuerda frotada.</td><td>Violin, Cello, Section, Cinema, Tasto, Bridge, Spiccato, Rosin</td></tr><tr><td><b>Riser</b></td><td>Subidas, bajadas e impactos.</td><td>Build, Short, Long, Tonal, Fall, Downlift, Wind, Hit</td></tr><tr><td><b>Granular</b></td><td>Una nube de granos sobre ocho sonidos propios.</td><td>Cloud, Dust, Freeze, Shimmer, Glitch, Rumble, Bells, Swarm</td></tr><tr><td><b>Replicant</b></td><td>Sintetizador de 16 voces, con dos osciladores y supersaw.</td><td>City Brass, Off-World Pad, Neon Lead, Low Orbit, Glass Pluck, Rain Strings, Night Bell, Blackout</td></tr><tr><td><b>Plaits</b></td><td>24 motores en uno: FM, cuerdas, acordes, voz y más.</td><td>String Machine, Modal Bell, Plucked String, Chord Stab, Glass FM, Swarm, Table Drift, Chip Lead</td></tr><tr><td><b>Tribe</b></td><td>Percusión sintética con delay y granulador.</td><td>Deep Drum, Wood Block, Laser, Noise Hat, Robot Talk, Crushed Tom, Echo Blip, Alarm</td></tr><tr><td><b>Zhora</b></td><td>Toca un modular por voltaje y lo mantiene afinado. Pide una placa con salidas CV.</td><td>—</td></tr><tr><td><b>Kick</b></td><td>Bombo, con 9 motores.</td><td>—</td></tr><tr><td><b>Snare</b></td><td>Redoblante y palmas, con 10 motores.</td><td>—</td></tr><tr><td><b>Hi-hat</b></td><td>Platillos, con 4 motores.</td><td>—</td></tr><tr><td><b>Tom</b></td><td>Toms, con 4 motores.</td><td>—</td></tr><tr><td><b>Percussion</b></td><td>Percusión, con 3 motores.</td><td>—</td></tr><tr><td><b>Cymbal</b></td><td>Crash y ride.</td><td>—</td></tr><tr><td><b>Bass Synth</b></td><td>Bajo monofónico con glide.</td><td>—</td></tr><tr><td><b>Poly Synth</b></td><td>Polifónico clásico de hasta 16 voces.</td><td>—</td></tr><tr><td><b>Sampler</b></td><td>Toca, recorta y corta samples.</td><td>—</td></tr><tr><td><b>Sampler Preview</b></td><td>Escucha un sample antes de quedárselo.</td><td>—</td></tr><tr><td><b>Audio</b></td><td>Loops que siguen el tempo.</td><td>—</td></tr></table></div>
+<h2 id="tus-samples">Samples: tus propios sonidos</h2>
+<p>Un <b>sample</b> es una grabación: siempre dice lo mismo, más agudo o más grave. Un <b>cartucho</b> es un instrumento: fabrica el sonido en el momento, y sus perillas lo cambian de verdad.</p>
+<div class="tabla"><table><tr><th></th><th>Sample</th><th>Cartucho</th></tr>
+<tr><td><b>Qué es</b></td><td>Un archivo de audio</td><td>Las instrucciones para hacer un sonido</td></tr>
+<tr><td><b>Se parece a</b></td><td>Una foto</td><td>Una cámara</td></tr>
+<tr><td><b>Sirve para</b></td><td>Baterías, voces, loops, sonidos reales</td><td>Bajos, melodías, acordes, sonidos que se mueven</td></tr>
+<tr><td><b>Se toca con</b></td><td>Sampler o Audio</td><td>Es él mismo un instrumento</td></tr>
+<tr><td><b>Dónde aparece</b></td><td><kbd>BROWSE</kbd>, en LOOPS u ONE-SHOTS</td><td><kbd>PLUG-IN</kbd>, y sus presets en <kbd>BROWSE</kbd></td></tr>
+<tr><td><b>Cómo entra</b></td><td>Copiando el archivo a la carpeta <b>Samples</b></td><td>Copiando el archivo a la carpeta <b>Cartridges</b></td></tr></table></div>
+<div class="receta" id="agregar"><h3>Agregar un sample o un cartucho</h3>
+<p>Es lo mismo para los dos: copiás el archivo a su carpeta y aparece solo, en unos segundos y sin cerrar Stardeck.</p>
+<div class="tabla"><table><tr><th>Equipo</th><th>Dónde están las dos carpetas</th></tr>
+<tr><td>Mac</td><td><code>Documentos</code> › <code>Native Instruments</code> › <code>Maschine 3</code></td></tr>
+<tr><td>Android</td><td><code>Android/data/app.deckard/files</code> › <code>Native Instruments</code> › <code>Maschine 3</code></td></tr></table></div>
+<div class="tabla"><table><tr><th>Carpeta</th><th>Qué va</th><th>Dónde aparece</th></tr>
+<tr><td><code>Samples</code></td><td>WAV, AIFF o MP3</td><td><kbd>BROWSE</kbd>, en LOOPS u ONE-SHOTS. El botón 4 (USER) deja solo lo tuyo</td></tr>
+<tr><td><code>Cartridges</code></td><td>El texto del cartucho, terminado en <code>.txt</code></td><td><kbd>PLUG-IN</kbd>, con la perilla 3 (VENDOR) en Cartridges, y sus presets en <kbd>BROWSE</kbd></td></tr></table></div>
+<p>El botón 8 (LOAD) lo pone en el pad elegido.</p>
+<ul><li><b>¿Por qué dice «Native Instruments»?</b> Porque Stardeck usa la misma carpeta que Maschine: si tenés los dos, comparten sonidos y proyectos. Si no tenés Maschine, creala con ese nombre.</li><li><b>En la Mac</b> los samples también pueden quedarse donde están: Preferencias, Library, «Add…», y elegís la carpeta.</li><li><b>En Android</b> se copian por cable desde la computadora. Si se desinstala la app, se borran: guardá una copia.</li></ul>
+</div>
+<div class="receta" id="nombres"><h3>Cómo nombrar los samples</h3>
+<ul><li><b>Un loop lleva su tempo:</b> <code>drums_124bpm.wav</code> o <code>Bajo[124].wav</code> va a LOOPS. Sin tempo en el nombre va a ONE-SHOTS.</li><li><b>Un sonido afinado lleva su nota:</b> <code>Piano F#2.wav</code>.</li><li><b>Las subcarpetas son las categorías:</b> lo que esté en <code>Samples/Bombos</code> aparece bajo «Bombos».</li></ul>
+</div>
+
+<h2 id="cartuchos">Cartuchos: hacé tu instrumento</h2>
+<p>Un <b>cartucho</b> es un instrumento escrito en un texto corto: qué perillas tiene y cómo se arma el sonido. Stardeck se ocupa de lo demás: la imagen, el dibujo que se mueve, los pads, los patrones y guardar. El mismo archivo sirve en la Mac y en Android.</p>
+<figure><img class="mk3" src="../img/cartucho.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Kalimba, un cartucho de treinta líneas, con su dibujo y sus ocho perillas."><figcaption>Kalimba, un cartucho de treinta líneas, con su dibujo y sus ocho perillas.</figcaption></figure>
+<p>La primera vez, Stardeck deja tres de ejemplo en la carpeta: <b>Comet</b>, <b>Glass</b> y <b>Reese</b>. Cargalos, abrí sus textos y cambiales un número.</p>
+<div class="receta" id="con-ia"><h3>Hacerlo con una IA, sin programar</h3>
+<p>A esto se lo llama <i>vibe coding</i>: describís lo que querés escuchar y la IA escribe el texto.</p>
+<ol><li>Pedile el instrumento a Claude, o a otra IA que pueda leer páginas web, con la primera frase de abajo.</li><li>Guardá lo que te da en un archivo, por ejemplo <code>kalimba.txt</code>, dentro de <code>Cartridges</code>.</li><li>La MK3 avisa «New: Kalimba». Cargalo desde <kbd>PLUG-IN</kbd> y tocá.</li><li>Corregí de a una cosa por vez, diciendo lo que escuchás. Guardá el archivo de nuevo y volvé a cargarlo.</li></ol>
+<h4>Para empezar</h4>
+<blockquote>Leé https://jsrxar77.github.io/stardeck-web/es/manual.html#formato y escribime un cartucho de Stardeck que se llame [kalimba]. Tiene que sonar como [una kalimba de madera, corta y cálida]. Es para [melodías]. Primero decime qué haría cada una de las ocho perillas. Cuando te diga que sí, dame el texto completo, con cuatro presets que suenen distintos.</blockquote>
+<h4>Para corregirlo</h4>
+<blockquote>El ataque es muy [duro]: quiero que [entre más suave]. No cambies nada más.</blockquote>
+<blockquote>Con la perilla [3] al máximo [satura]. Que llegue hasta donde todavía suena bien.</blockquote>
+<h4>Si no lo acepta</h4>
+<blockquote>Stardeck dice: [kalimba.txt, line 14: …]. Corregilo y dame el texto completo.</blockquote>
+</div>
+<div class="receta" id="pedir-bien"><h3>Qué decir para que salga bien</h3>
+<div class="tabla"><table><tr><th>En vez de</th><th>Decí</th></tr>
+<tr><td>«Que suene lindo»</td><td>Un instrumento o un disco de referencia, y dos adjetivos: «como un vibráfono, oscuro y largo»</td></tr>
+<tr><td>«Agregale opciones»</td><td>Qué querés mover con la mano: «la perilla 2 abre el brillo»</td></tr>
+<tr><td>«No me gusta»</td><td>Qué escuchás y en qué momento: «al soltar el pad queda un zumbido»</td></tr>
+<tr><td>Cinco cambios juntos</td><td>Uno por vez, y escuchás</td></tr></table></div>
+</div>
+<div class="receta" id="formato"><h3>El formato del texto</h3>
+<p>Una cosa por línea. Lo que sigue a <code>#</code> es un comentario. Las perillas van antes que el sonido. Las palabras van en inglés.</p>
+<div class="tabla"><table><tr><th>Línea</th><th>Qué dice</th></tr>
+<tr><td><code>name kalimba</code></td><td>El nombre: una palabra de hasta diez minúsculas, números o guiones. No puede ser el de un instrumento que ya viene</td></tr>
+<tr><td><code>icon P 4,20 12,4 20,20 ; D 12,7 2</code></td><td>El icono, en una grilla de 24 por 24. <code>P</code> es una línea que pasa por esos puntos y <code>D</code>, un círculo lleno: centro y radio. Es opcional</td></tr>
+<tr><td><code>knob cutoff hz 60 6000 0.45</code></td><td>Una perilla: nombre de hasta diez letras, unidad y dónde arranca, de 0 a 1. Las unidades son <code>percent</code>, <code>hz</code>, <code>ms</code> y <code>semis</code>; las tres últimas llevan mínimo y máximo. Tienen que ser <b>cuatro u ocho</b></td></tr>
+<tr><td><code>voices 6</code></td><td>Cuántas notas a la vez, de 1 a 8</td></tr>
+<tr><td><code>osc saw level 0.6 semis 12</code></td><td>Un oscilador, hasta cuatro: <code>sine</code>, <code>triangle</code>, <code>saw</code> o <code>square</code>. Acepta <code>level</code>, <code>semis</code>, <code>ratio</code>, <code>width</code> (el ancho de la cuadrada) y <code>fm</code> (en una <code>sine</code>: cuánto la dobla el oscilador de la línea anterior)</td></tr>
+<tr><td><code>noise level 0.2*env</code></td><td>Ruido blanco</td></tr>
+<tr><td><code>filter low hz cutoff semis env*24 reso 0.3</code></td><td>Un filtro, hasta dos en fila: <code>low</code>, <code>high</code> o <code>band</code></td></tr>
+<tr><td><code>amp attack 3 decay 200 sustain 1 release 70</code></td><td>La envolvente del volumen. Los tiempos van en milisegundos</td></tr>
+<tr><td><code>env attack 1 decay 300 sustain 0 release 200</code></td><td>Otra envolvente, para lo que quieras</td></tr>
+<tr><td><code>lfo sine hz 0.5</code></td><td>Una onda lenta para cada nota</td></tr>
+<tr><td><code>drive 0.3</code></td><td>Saturación</td></tr>
+<tr><td><code>chorus 0.4</code></td><td>Chorus</td></tr>
+<tr><td><code>echo ms 340 feedback 0.4 mix 0.2</code></td><td>Eco, de hasta un segundo</td></tr>
+<tr><td><code>level level</code></td><td>El volumen final. Acá lo maneja una perilla llamada <code>level</code></td></tr>
+<tr><td><code>preset deep 0.45 0.40 0.10 0.80</code></td><td>Un preset, hasta ocho: nombre de hasta diez letras y un valor de 0 a 1 para cada perilla, en orden</td></tr></table></div>
+<p><b>Los valores</b> son sumas y multiplicaciones escritas sin espacios: <code>0.2+cutoff*env*0.5</code>. Pueden usar números, el nombre de una perilla y estas palabras:</p>
+<ul><li><code>env</code>: la segunda envolvente, de 0 a 1.</li><li><code>lfo</code>: la onda lenta, de −1 a 1.</li><li><code>vel</code>: la fuerza del golpe, de 0 a 1.</li><li><code>key</code>: cuántos semitonos hay desde el C4.</li><li><code>random</code>: un número distinto en cada nota, de −1 a 1.</li></ul>
+<h4>Uno completo</h4>
+<pre><code># kalimba: short, warm wooden tines. A sine for the body, a bright tap at the start.
+name kalimba
+icon P 4,20 20,20 ; P 7,20 7,9 ; P 10.5,20 10.5,5 ; P 14,20 14,7 ; P 17.5,20 17.5,11
+
+knob wood percent 0.40
+knob tine percent 0.35
+knob decay ms 120 3000 0.50
+knob tap percent 0.30
+knob warmth hz 400 9000 0.65
+knob echo percent 0.20
+knob wide percent 0.25
+knob level percent 0.75
+
+voices 8
+osc sine level 0 ratio 5.4
+osc sine level 1 fm tine*env*0.5
+osc sine level wood*0.5*env semis 12
+noise level tap*env*env*0.5
+env attack 1 decay decay*0.3 sustain 0 release 90
+amp attack 1 decay decay sustain 0 release 180
+filter low hz warmth semis vel*10 reso 0.1
+chorus wide*0.6
+echo ms 280 feedback 0.2+echo*0.4 mix echo*0.6
+level level
+
+#      name   wood tine decay tap warmth echo wide level
+preset thumb   0.40 0.35 0.50 0.30 0.65 0.20 0.25 0.75
+preset soft    0.55 0.10 0.60 0.05 0.40 0.25 0.35 0.85
+preset bright  0.25 0.70 0.45 0.50 0.90 0.15 0.20 0.65
+preset box     0.80 0.25 0.25 0.70 0.45 0.00 0.10 0.80</code></pre>
+</div>
+<div class="receta" id="cartucho-bueno"><h3>Para que quede redondo</h3>
+<ul><li><b>Que suene apenas se carga</b>, sin girar nada.</li><li><b>Ocho perillas que se noten.</b> La última, el volumen.</li><li><b>Que se calle</b> al soltar la nota.</li><li><b>Presets que no se parezcan</b> entre sí.</li></ul>
+<p class="nota">Es seguro probar: el texto no es un programa. Si algo está mal, Stardeck no lo carga y dice en qué línea. Y cada proyecto guarda adentro sus cartuchos, así que suena igual en otro equipo.</p>
+</div>
+<h2 id="efectos">Los efectos</h2>
+<div class="tabla"><table><tr><th>Nombre</th><th>Qué hace</th><th>Presets</th></tr><tr><td><b>Compressor</b></td><td>Empareja el volumen.</td><td>Glue, Punch, Squash, Gentle</td></tr><tr><td><b>Gate</b></td><td>Corta lo que suena bajito.</td><td>Tight, Loose, Chop, Half</td></tr><tr><td><b>Transient Master</b></td><td>Más o menos golpe y cola.</td><td>Snap, Tight, Room, Soft</td></tr><tr><td><b>Limiter</b></td><td>Un techo que no se pasa.</td><td>Safety, Loud, Louder, Pumping</td></tr><tr><td><b>Maximizer</b></td><td>Más fuerte.</td><td>Lift, Dense, Hard, Turbo</td></tr><tr><td><b>EQ</b></td><td>Cuatro bandas.</td><td>Low Cut, Warm, Air, Smile</td></tr><tr><td><b>Filter</b></td><td>Pasabajos, pasabanda, pasaaltos y notch.</td><td>Dark, Thin, Radio, Wobble</td></tr><tr><td><b>Chorus</b></td><td>Dobla y ensancha.</td><td>Wide, Slow, Shimmer, Seasick</td></tr><tr><td><b>Flanger</b></td><td>Barrido metálico.</td><td>Jet, Slow Sweep, Metal, Hollow</td></tr><tr><td><b>FM</b></td><td>Modula la frecuencia.</td><td>Ring, Growl, Bright, Subtle</td></tr><tr><td><b>Freq Shifter</b></td><td>Corre todas las frecuencias.</td><td>Detuned, Barber Pole, Robot, Wide</td></tr><tr><td><b>Phaser</b></td><td>Muescas que se mueven.</td><td>Slow, Eight, Resonant, Fast</td></tr><tr><td><b>Reverb</b></td><td>Sala, hall y placa.</td><td>Small Room, Bright Hall, Long Hall, Plate</td></tr><tr><td><b>Legacy Reverb</b></td><td>La reverb clásica, con 4 salas.</td><td>Room, Hall, Dark, Bright</td></tr><tr><td><b>Ice</b></td><td>Una sala congelada.</td><td>Frozen, Glass, Cave, Frost</td></tr><tr><td><b>Metaverb</b></td><td>Espacios enormes.</td><td>Small, Wide, Dark, Endless</td></tr><tr><td><b>Reflex</b></td><td>Primeras reflexiones.</td><td>Tile, Tunnel, Slap, Haze</td></tr><tr><td><b>Beat Delay</b></td><td>Ecos a tempo.</td><td>Eighths, House Echo, Dub, Wide</td></tr><tr><td><b>Grain Delay</b></td><td>Ecos hechos nube.</td><td>Cloud, Octave Up, Backwards, Dust</td></tr><tr><td><b>Grain Stretch</b></td><td>Estira lo que suena, con la canción en marcha.</td><td>Half Time, Smear, Down, Blend</td></tr><tr><td><b>Resochord</b></td><td>Seis cuerdas que resuenan.</td><td>Bells, Drone, Strings, Short</td></tr><tr><td><b>Distortion</b></td><td>De tibia a fuzz.</td><td>Warm, Crunch, Fuzz, Scream</td></tr><tr><td><b>Lo-Fi</b></td><td>Menos bits.</td><td>Sampler 12, Old Game, Phone, Broken</td></tr><tr><td><b>Saturator</b></td><td>Cinta y válvula.</td><td>Soft, Hot, Tape, Tube</td></tr><tr><td><b>Vinyl Emulation</b></td><td>Un disco gastado.</td><td>Clean Record, Dusty, Worn Out, Rumble</td></tr><tr><td><b>Tuner</b></td><td>Afinador.</td><td>—</td></tr><tr><td><b>Octa Delay</b></td><td>Eco que rebota de lado a lado.</td><td>Ping Pong, Slapback, Long, Machine Gun</td></tr><tr><td><b>Octa Reverb</b></td><td>Sala chica.</td><td>Room, Dark Hall, Bright, Wash</td></tr><tr><td><b>Octa Chorus</b></td><td>Dos voces que se mecen.</td><td>Ensemble, Slow, Vibrato, Thick</td></tr><tr><td><b>Octa Filter</b></td><td>De pasabajos a pasaaltos en una perilla.</td><td>Dark, Telephone, Squelch, Bass Cut</td></tr><tr><td><b>Octa Drive</b></td><td>Saturación suave.</td><td>Warm, Crunch, Fuzz, Edge</td></tr><tr><td><b>Octa Crush</b></td><td>Menos bits y menos frecuencia.</td><td>Eight Bit, Old Game, Radio, Dust</td></tr><tr><td><b>Octa Phaser</b></td><td>Cuatro etapas.</td><td>Slow, Deep, Fast, Hint</td></tr></table></div>
+<h3>Perform FX</h3>
+<div class="tabla"><table><tr><th>Nombre</th><th>Qué hace</th></tr><tr><td><b>Perform Filter</b></td><td>Barrer el filtro con el dedo.</td></tr><tr><td><b>Perform Flanger</b></td><td>Flanger o phaser.</td></tr><tr><td><b>Perform Burst Echo</b></td><td>Lanza ecos.</td></tr><tr><td><b>Perform Reso Echo</b></td><td>Ecos que resuenan.</td></tr><tr><td><b>Perform Ring</b></td><td>Metálico.</td></tr><tr><td><b>Perform Stutter</b></td><td>Corta y repite.</td></tr><tr><td><b>Perform Tremolo</b></td><td>Sube y baja el volumen.</td></tr><tr><td><b>Perform Scratcher</b></td><td>Como un disco.</td></tr></table></div>
+
+<h2 id="botones">Todos los botones</h2>
+<div class="tabla"><table><tr><th>Botón</th><th>Qué hace</th><th>Con SHIFT</th></tr>
+<tr><td>PLAY · STOP · REC</td><td>Arranca y pausa, frena, graba</td><td></td></tr>
+<tr><td>RESTART</td><td>Vuelve al principio</td><td>Prende o apaga la repetición</td></tr>
+<tr><td>TAP</td><td>Marca el tempo</td><td>Metrónomo</td></tr>
+<tr><td>ERASE + pad</td><td>Borra las notas de ese sonido</td><td>ERASE + grupo: borra el grupo</td></tr>
+<tr><td>A a H</td><td>Elige el grupo; uno vacío lo crea</td><td></td></tr>
+<tr><td>PAD MODE · KEYBOARD · CHORDS · STEP</td><td>Los pads son sonidos, notas, acordes o pasos</td><td>STEP: elige qué parte del patrón se ve</td></tr>
+<tr><td>SCENE · PATTERN · EVENTS</td><td>Mantener: escenas, patrones y notas</td><td></td></tr>
+<tr><td>SELECT</td><td>Mantener: elige sin sonar</td><td>Crea un LFO</td></tr>
+<tr><td>SOLO</td><td>Mantener: deja solo un pad</td><td>Matriz de modulación</td></tr>
+<tr><td>MUTE</td><td>Mantener: silencia un pad</td><td></td></tr>
+<tr><td>CHANNEL · PLUG-IN · VARIATION · MACRO</td><td>Canal, instrumento y efectos, groove, macros</td><td>MACRO: asignar una</td></tr>
+<tr><td>ARRANGE · MIX · BROWSE · SAMPLE</td><td>Ideas y canción, mezcla, buscador, sampler</td><td>ARRANGE: pasar de ideas a canción</td></tr>
+<tr><td>FILE · SETTINGS · AUTO</td><td>Archivos, ajustes, grabar automatización</td><td></td></tr>
+<tr><td>VOLUME · SWING · TEMPO</td><td>La rueda cambia ese valor</td><td></td></tr>
+<tr><td>NOTE REPEAT</td><td>Mantener: repite el pad apretado</td><td>Arpegiador</td></tr>
+<tr><td>LOCK</td><td>Sale de las fotos</td><td>Fotos de las perillas</td></tr>
+<tr><td>FOLLOW</td><td>La vista sigue a la música</td><td>Mantener: la grilla</td></tr>
+<tr><td>FIXED VEL</td><td>Todos los golpes con la misma fuerza</td><td></td></tr>
+<tr><td>PITCH · MOD · PERFORM · NOTES</td><td>Para qué sirve la tira</td><td>PERFORM: la página del Perform FX</td></tr>
+<tr><td>Pad 1</td><td></td><td>Deshacer</td></tr>
+</table></div>
+
+<h2 id="problemas">Si algo no anda</h2>
+<h3>PLUG-IN dice EMPTY o no lista nada</h3><p>Falta apretar la rueda: recién ahí aparece la lista.</p>
+<h3>BROWSE dice «Indexing the library»</h3><p>Está leyendo tus librerías por primera vez. Va mostrando lo que encuentra; se puede usar mientras tanto.</p>
+<h3>Un sonido está mudo</h3><p>Fijate en <kbd>MUTE</kbd>. Si el proyecto usa samples o plugins que no están en ese equipo, ese sonido queda mudo.</p>
+<h3>No se oye nada en toda la Mac</h3><p>Si tampoco suenan los otros programas, se trabó el audio de macOS. En la Terminal: <code>sudo killall coreaudiod</code>.</p>
+<h3>La MK3 no responde</h3><p>Otro programa la está usando. Cerrá Maschine u Octachrome y volvé a abrir Stardeck.</p>
+<h3>Grain Stretch no hace nada</h3><p>Solo actúa con la canción en marcha.</p>
+
+<h2 id="limites">Lo que no hace</h2>
+<ul>
+<li>En Android no hay plugins VST ni Audio Units, ni separación de stems.</li>
+<li>En Android todavía no se puede grabar por la entrada de audio de la MK3.</li>
+<li>Las pantallas de la MK3 están en inglés, como en Maschine.</li>
+<li>No trae samples ni kits de Native Instruments: usa los que ya tengas.</li>
+</ul>
+</main>
+<footer class="pie"><p>Stardeck es una versión no oficial de <a href="https://github.com/Panic-Signals/Deckard">DECKARD</a>, de Josh Summitt y Panic Signals. Licencia GPL-2.0.</p>
+<p>Maschine y Native Instruments son marcas de Native Instruments GmbH. Este proyecto no tiene relación con esa empresa.</p></footer></body></html>

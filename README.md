@@ -1,7 +1,7 @@
-# Stardeck: la web y el manual
+# Stardeck: website and manual
 
-https://jsrxar77.github.io/stardeck-web/
+https://jsrxar77.github.io/stardeck-web/ (English) · https://jsrxar77.github.io/stardeck-web/es/ (español)
 
-Stardeck es una versión no oficial de [DECKARD](https://github.com/Panic-Signals/Deckard), de Josh Summitt y Panic Signals. Acá están solo las páginas ya armadas. Todavía no hay una versión para descargar.
+Stardeck is an unofficial version of [DECKARD](https://github.com/Panic-Signals/Deckard), by Josh Summitt and Panic Signals. Only the built pages are here. There is no version to download yet.
 
-La letra es Jost, con licencia SIL Open Font (`fuentes/OFL.txt`).
+The typeface is Jost, under the SIL Open Font licence (`fuentes/OFL.txt`).

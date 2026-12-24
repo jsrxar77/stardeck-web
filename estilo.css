@@ -13,6 +13,7 @@ img{max-width:100%;height:auto;display:block}
 .barra a{text-decoration:none;color:var(--dim)}.barra a:hover,.barra a[aria-current]{color:var(--fg)}
 .barra .casa{display:flex;align-items:center;gap:10px;color:var(--fg);font-size:21px;font-weight:400}.barra img{width:32px}
 .barra nav{display:flex;flex-wrap:wrap;gap:4px 20px;justify-content:flex-end}
+.barra .idioma{border:1px solid var(--linea);border-radius:8px;padding:0 10px}
 main{max-width:1120px;margin:auto;padding:0 22px 60px}
 h1{font-size:clamp(44px,8vw,88px);line-height:1.02;letter-spacing:-.01em}
 main>h1{padding-top:56px}

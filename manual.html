@@ -12,15 +12,14 @@
 <nav class="indice" aria-label="Índice"><a href="#abrir">Qué hace falta y cómo se abre</a> <a href="#unidad">La MK3 en un minuto</a> <a href="#recetas">Recetas</a> <a href="#instrumentos">Los instrumentos</a> <a href="#tus-samples">Samples: tus propios sonidos</a> <a href="#cartuchos">Cartuchos: hacé tu instrumento</a> <a href="#efectos">Los efectos</a> <a href="#botones">Todos los botones</a> <a href="#problemas">Si algo no anda</a> <a href="#limites">Lo que no hace</a></nav>
 
 <h2 id="abrir">Qué hace falta y cómo se abre</h2>
-<p class="nota">Stardeck es un proyecto personal en desarrollo. Todavía no hay una versión para descargar: los comandos y las carpetas de este manual son los de la Mac donde se hace.</p>
+<p class="nota">Stardeck es un proyecto personal en desarrollo. Todavía no hay una versión para descargar.</p>
 <ul>
 <li><b>Una Maschine MK3</b>, enchufada por USB.</li>
 <li><b>Una Mac</b>, o una consola o teléfono <b>Android 13</b> o más nuevo, de 64 bits.</li>
 <li><b>Opcional:</b> tus librerías de Maschine. Sin ellas suenan los sintetizadores; los kits y samples necesitan sus archivos.</li>
 </ul>
 <h3>En la Mac</h3>
-<pre><code>cd ~/Projects/apps/stardeck && ./stardeck</code></pre>
-<p>La primera vez compila unos minutos; después abre enseguida. Antes hay que cerrar Maschine y Octachrome, porque también toman la MK3.</p>
+<p>Cerrá Maschine y Octachrome, porque también toman la MK3. Enchufá la MK3 y abrí Stardeck.</p>
 <h3>En Android</h3>
 <ol>
 <li>Cerrá Octachrome, si la tenés abierta.</li>
@@ -151,14 +150,17 @@
 <tr><td><b>Se toca con</b></td><td>Sampler o Audio</td><td>Es él mismo un instrumento</td></tr>
 <tr><td><b>Dónde aparece</b></td><td><kbd>BROWSE</kbd>, en LOOPS u ONE-SHOTS</td><td><kbd>PLUG-IN</kbd>, y sus presets en <kbd>BROWSE</kbd></td></tr>
 <tr><td><b>Cómo entra</b></td><td>Copiando el archivo a una carpeta</td><td>Hoy, pidiéndoselo a Claude: viene adentro del programa</td></tr></table></div>
-<div class="receta"><h3>Agregar samples en la Mac</h3>
-<ol><li>Copiá los archivos acá, en la carpeta que quieras:<pre><code>Documentos/Native Instruments/Maschine 3/Samples</code></pre></li><li>En la ventana, apretá «Refresh» en el navegador de sonidos. O cerrá y volvé a abrir Stardeck, que revisa la carpeta al empezar.</li><li><kbd>BROWSE</kbd>, y con los botones 1 y 2 llegá a LOOPS u ONE-SHOTS. El botón 4 (USER) deja solo lo tuyo.</li><li>Botón 8 (LOAD) lo pone en el pad elegido.</li></ol>
-<p>Sirven <b>WAV, AIFF y MP3</b>. Si ya tenés una carpeta de sonidos en otro lado, no hace falta moverla: en la ventana, Preferencias, Library, «Add…».</p>
+<div class="receta"><h3>Agregar samples</h3>
+<ol><li>Copiá los archivos a la carpeta <b>Samples</b>. Es la misma en todos lados; cambia dónde empieza:
+<div class="tabla"><table><tr><th>Equipo</th><th>Carpeta</th></tr>
+<tr><td>Mac</td><td><code>Documentos</code> › <code>Native Instruments</code> › <code>Maschine 3</code> › <code>Samples</code></td></tr>
+<tr><td>Android</td><td><code>Android/data/app.deckard/files</code> › <code>Native Instruments</code> › <code>Maschine 3</code> › <code>Samples</code></td></tr></table></div></li>
+<li>Cerrá y volvé a abrir Stardeck, que revisa la carpeta al empezar. En la Mac también alcanza con «Refresh», en el navegador de sonidos de la ventana.</li><li><kbd>BROWSE</kbd>, y con los botones 1 y 2 llegá a LOOPS u ONE-SHOTS. El botón 4 (USER) deja solo lo tuyo.</li><li>Botón 8 (LOAD) lo pone en el pad elegido.</li></ol>
+<p>Sirven <b>WAV, AIFF y MP3</b>.</p>
+<p><b>¿Por qué dice «Native Instruments»?</b> Porque Stardeck usa la misma carpeta que Maschine: si tenés los dos, comparten sonidos y proyectos. Si no tenés Maschine, creala con ese nombre.</p>
+<ul><li><b>En la Mac</b> podés dejar tus sonidos donde están: Preferencias, Library, «Add…», y elegís la carpeta.</li><li><b>En Android</b> se copian por cable desde la computadora, a la consola o a su tarjeta. Si se desinstala la app, se borran: guardá una copia.</li></ul>
 <h4>Cómo nombrarlos</h4>
 <ul><li><b>Un loop lleva su tempo:</b> <code>drums_124bpm.wav</code> o <code>Bajo[124].wav</code> va a LOOPS. Sin tempo en el nombre va a ONE-SHOTS.</li><li><b>Un sonido afinado lleva su nota:</b> <code>Piano F#2.wav</code>.</li><li><b>Las subcarpetas son las categorías:</b> lo que esté en <code>Samples/Bombos</code> aparece bajo «Bombos».</li></ul>
-</div>
-<div class="receta"><h3>Agregar samples en Android</h3>
-<p>Van en la misma carpeta, adentro de la app: <code>Android/data/app.deckard/files/Native Instruments/Maschine 3/Samples</code>, en la consola o en su tarjeta. Se copian por cable desde la computadora. Si se desinstala la app, se borran: guardá una copia.</p>
 </div>
 
 <h2 id="cartuchos">Cartuchos: hacé tu instrumento</h2>
@@ -166,7 +168,7 @@
 <p>Los ocho de Octachrome (Acid, Keys, Voice, FM Bass, Wind, Bow, Riser y Granular) son cartuchos. Los de DECKARD están hechos de otra forma.</p>
 <div class="receta"><h3>Hacerlo con Claude, sin programar</h3>
 <p>A esto se lo llama <i>vibe coding</i>: describís lo que querés escuchar y Claude escribe el código.</p>
-<ol><li>Abrí la carpeta <code>~/Projects/apps/stardeck</code> en VS Code y empezá una conversación con Claude.</li><li>Pedile el instrumento con la frase de abajo.</li><li>Abrí Stardeck, cargalo en un pad y tocá.</li><li>Corregí de a una cosa por vez, diciendo lo que escuchás.</li><li>Cuando te guste, pedile que lo termine y que corra todas las pruebas.</li></ol>
+<ol><li>Abrí la carpeta del código de Stardeck en VS Code y empezá una conversación con Claude.</li><li>Pedile el instrumento con la frase de abajo.</li><li>Abrí Stardeck, cargalo en un pad y tocá.</li><li>Corregí de a una cosa por vez, diciendo lo que escuchás.</li><li>Cuando te guste, pedile que lo termine y que corra todas las pruebas.</li></ol>
 </div>
 <div class="receta"><h3>Las frases</h3>
 <p>Cambiá lo que está entre corchetes.</p>

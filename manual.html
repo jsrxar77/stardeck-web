@@ -195,6 +195,7 @@ if(w!==h)location.replace('es/manual.html'+location.hash)})()</script>
 <p>One thing per line. Whatever follows <code>#</code> is a comment. The knobs come before the sound. The words are in English.</p>
 <div class="tabla"><table><tr><th>Line</th><th>What it says</th></tr>
 <tr><td><code>name kalimba</code></td><td>The name: one word of at most ten small letters, digits or hyphens. It can't be the name of an instrument that comes with Stardeck</td></tr>
+<tr><td><code>type pluck</code></td><td>What kind of sound it is, for its picture: one word of at most seven small letters, such as <code>bass</code>, <code>lead</code>, <code>keys</code>, <code>bell</code>, <code>pluck</code>, <code>pad</code> or <code>drum</code>. Optional: without it, the picture says <code>synth</code></td></tr>
 <tr><td><code>icon P 4,20 12,4 20,20 ; D 12,7 2</code></td><td>The icon, on a 24 by 24 grid. <code>P</code> is a line through those points and <code>D</code> a filled circle: centre and radius. Optional</td></tr>
 <tr><td><code>knob cutoff hz 60 6000 0.45</code></td><td>A knob: a name of at most ten letters, a unit and where it starts, 0 to 1. The units are <code>percent</code>, <code>hz</code>, <code>ms</code> and <code>semis</code>; the last three take a lowest and a highest value. There must be <b>four or eight</b></td></tr>
 <tr><td><code>voices 6</code></td><td>How many notes at once, 1 to 8</td></tr>
@@ -214,6 +215,7 @@ if(w!==h)location.replace('es/manual.html'+location.hash)})()</script>
 <h4>A complete one</h4>
 <pre><code># kalimba: short, warm wooden tines. A sine for the body, a bright tap at the start.
 name kalimba
+type pluck
 icon P 4,20 20,20 ; P 7,20 7,9 ; P 10.5,20 10.5,5 ; P 14,20 14,7 ; P 17.5,20 17.5,11
 
 knob wood percent 0.40

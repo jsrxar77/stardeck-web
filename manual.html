@@ -44,10 +44,10 @@ if(w!==h)location.replace('es/manual.html'+location.hash)})()</script>
 
 <h2 id="recetas">Recipes</h2>
 
-<div class="receta" id="demo"><h3>Open the example song</h3>
-<ol><li><kbd>FILE</kbd> and button 6 (PROJECTS).</li><li><b>(Demo) Stardeck House</b> is the first on the list. Button 8 (LOAD).</li><li>If it asks “Save changes”, button 6 (DON'T SAVE) discards what you had and button 5 (SAVE) keeps it.</li><li><kbd>PLAY</kbd>.</li></ol>
+<div class="receta" id="demo"><h3>Open the example songs</h3>
+<ol><li><kbd>FILE</kbd> and button 6 (PROJECTS).</li><li>The first two on the list are <b>(Demo) Stardeck House</b>, electronic, and <b>(Demo) Stardeck Indie</b>, a band with guitars. Choose one with the encoder and press button 8 (LOAD).</li><li>If it asks “Save changes”, button 6 (DON'T SAVE) discards what you had and button 5 (SAVE) keeps it.</li><li><kbd>PLAY</kbd>.</li></ol>
 <p>With groups A to G and the pads you can look at each instrument while it plays. The drums, the piano and the voices need the Maschine 2 Factory library.</p>
-<figure><img class="mk3" src="img/demo.png" width="960" height="272" loading="lazy" alt="MK3 screens: The example song, first on the list. The first time, Stardeck goes through your library; you don&#x27;t have to wait."><figcaption>The example song, first on the list. The first time, Stardeck goes through your library; you don't have to wait.</figcaption></figure>
+<figure><img class="mk3" src="img/demo.png" width="960" height="272" loading="lazy" alt="MK3 screens: The example songs, first on the list. The first time, Stardeck goes through your library; you don&#x27;t have to wait."><figcaption>The example songs, first on the list. The first time, Stardeck goes through your library; you don't have to wait.</figcaption></figure>
 </div>
 
 <div class="receta" id="instrumento"><h3>Put an instrument on a pad</h3>
@@ -119,7 +119,7 @@ if(w!==h)location.replace('es/manual.html'+location.hash)})()</script>
 </div>
 
 <div class="receta" id="mezclar"><h3>Mix</h3>
-<ol><li><kbd>MIX</kbd>: the knobs are the volume of eight sounds.</li><li><kbd>CHANNEL</kbd>: the output, volume and pan of one sound.</li><li><kbd>VOLUME</kbd> and the encoder: the overall volume.</li></ol>
+<ol><li><kbd>MIX</kbd>: the knobs are the volume of eight sounds of the chosen group. In the example songs, the drums are group A.</li><li>The letters <kbd>A</kbd> to <kbd>H</kbd> change the group. The encoder pushed up shows all the groups together; pushed down, the sounds again.</li><li><kbd>CHANNEL</kbd>: the output, volume and pan of one sound.</li><li><kbd>VOLUME</kbd> and the encoder: the overall volume.</li></ol>
 <figure><img class="mk3" src="img/mezcla.png" width="960" height="272" loading="lazy" alt="MK3 screens: The mix of eight sounds."><figcaption>The mix of eight sounds.</figcaption></figure>
 </div>
 
@@ -280,7 +280,7 @@ preset box     0.80 0.25 0.25 0.70 0.45 0.00 0.10 0.80</code></pre>
 
 <h2 id="problemas">If something doesn't work</h2>
 <h3>PLUG-IN says EMPTY or lists nothing</h3><p>Press the encoder: only then does the list appear.</p>
-<h3>BROWSE says “Indexing the library”</h3><p>It's reading your libraries for the first time. It shows what it finds as it goes; you can use it meanwhile.</p>
+<h3>BROWSE says “Indexing the library”</h3><p>It's reading your libraries for the first time: a large one, on a card, takes several minutes. Then it says “Preparing the list” and the number stands still for a while: that's normal. You can play meanwhile. From then on it only reads what changed.</p>
 <h3>A sound is silent</h3><p>Check <kbd>MUTE</kbd>. If the project uses samples or plug-ins that aren't on that device, that sound stays silent.</p>
 <h3>Nothing can be heard on the whole Mac</h3><p>If other programs are silent too, macOS audio is stuck. In Terminal: <code>sudo killall coreaudiod</code>.</p>
 <h3>The MK3 doesn't respond</h3><p>Another program is using it. Close Maschine or Octachrome and open Stardeck again.</p>

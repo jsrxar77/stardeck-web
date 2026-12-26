@@ -44,10 +44,10 @@ if(w!==h)location.replace('../manual.html'+location.hash)})()</script>
 
 <h2 id="recetas">Recetas</h2>
 
-<div class="receta" id="demo"><h3>Abrir la canción de ejemplo</h3>
-<ol><li><kbd>FILE</kbd> y botón 6 (PROJECTS).</li><li><b>(Demo) Stardeck House</b> es la primera de la lista. Botón 8 (LOAD).</li><li>Si pregunta «Save changes», el botón 6 (DON'T SAVE) descarta lo anterior y el 5 (SAVE) lo guarda.</li><li><kbd>PLAY</kbd>.</li></ol>
+<div class="receta" id="demo"><h3>Abrir las canciones de ejemplo</h3>
+<ol><li><kbd>FILE</kbd> y botón 6 (PROJECTS).</li><li>Las dos primeras de la lista son <b>(Demo) Stardeck House</b>, electrónica, y <b>(Demo) Stardeck Indie</b>, una banda con guitarras. Elegí una con la rueda y apretá el botón 8 (LOAD).</li><li>Si pregunta «Save changes», el botón 6 (DON'T SAVE) descarta lo anterior y el 5 (SAVE) lo guarda.</li><li><kbd>PLAY</kbd>.</li></ol>
 <p>Con los grupos A a G y los pads vas viendo cada instrumento mientras suena. La batería, el piano y las voces necesitan la Factory de Maschine 2.</p>
-<figure><img class="mk3" src="../img/demo.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La canción de ejemplo, primera en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar."><figcaption>La canción de ejemplo, primera en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar.</figcaption></figure>
+<figure><img class="mk3" src="../img/demo.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: Las canciones de ejemplo, primeras en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar."><figcaption>Las canciones de ejemplo, primeras en la lista. La primera vez, Stardeck recorre tu librería; no hace falta esperar.</figcaption></figure>
 </div>
 
 <div class="receta" id="instrumento"><h3>Poner un instrumento en un pad</h3>
@@ -119,7 +119,7 @@ if(w!==h)location.replace('../manual.html'+location.hash)})()</script>
 </div>
 
 <div class="receta" id="mezclar"><h3>Mezclar</h3>
-<ol><li><kbd>MIX</kbd>: las perillas son el volumen de ocho sonidos.</li><li><kbd>CHANNEL</kbd>: la salida, el volumen y el paneo de un sonido.</li><li><kbd>VOLUME</kbd> y la rueda: el volumen general.</li></ol>
+<ol><li><kbd>MIX</kbd>: las perillas son el volumen de ocho sonidos del grupo elegido. En las canciones de ejemplo, la batería es el grupo A.</li><li>Las letras <kbd>A</kbd> a <kbd>H</kbd> cambian de grupo. La rueda hacia arriba muestra todos los grupos juntos; hacia abajo, vuelve a los sonidos.</li><li><kbd>CHANNEL</kbd>: la salida, el volumen y el paneo de un sonido.</li><li><kbd>VOLUME</kbd> y la rueda: el volumen general.</li></ol>
 <figure><img class="mk3" src="../img/mezcla.png" width="960" height="272" loading="lazy" alt="Pantallas de la MK3: La mezcla de ocho sonidos."><figcaption>La mezcla de ocho sonidos.</figcaption></figure>
 </div>
 
@@ -280,7 +280,7 @@ preset box     0.80 0.25 0.25 0.70 0.45 0.00 0.10 0.80</code></pre>
 
 <h2 id="problemas">Si algo no anda</h2>
 <h3>PLUG-IN dice EMPTY o no lista nada</h3><p>Falta apretar la rueda: recién ahí aparece la lista.</p>
-<h3>BROWSE dice «Indexing the library»</h3><p>Está leyendo tus librerías por primera vez. Va mostrando lo que encuentra; se puede usar mientras tanto.</p>
+<h3>BROWSE dice «Indexing the library»</h3><p>Está leyendo tus librerías por primera vez: una grande, en una tarjeta, lleva varios minutos. Después dice «Preparing the list» y el número queda quieto un rato: es normal. Se puede tocar mientras tanto. Las veces siguientes lee solo lo que cambió.</p>
 <h3>Un sonido está mudo</h3><p>Fijate en <kbd>MUTE</kbd>. Si el proyecto usa samples o plugins que no están en ese equipo, ese sonido queda mudo.</p>
 <h3>No se oye nada en toda la Mac</h3><p>Si tampoco suenan los otros programas, se trabó el audio de macOS. En la Terminal: <code>sudo killall coreaudiod</code>.</p>
 <h3>La MK3 no responde</h3><p>Otro programa la está usando. Cerrá Maschine u Octachrome y volvé a abrir Stardeck.</p>
